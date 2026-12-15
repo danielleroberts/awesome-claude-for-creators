@@ -115,6 +115,8 @@ I have a call with [name, role, company] about [topic]. Here's what I know: [not
 - [Remotion](https://www.remotion.dev): make videos with code. Claude can write the code, so you can edit Reels by describing what you want.
 - [HyperFrames](https://github.com/heygen-com/hyperframes): HTML-based video compositions that render to MP4.
 - [Apify](https://apify.com): ready-made scrapers for public social data. Useful for research workflows like outlier-radar.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp): an MCP server that turns long videos into branded, captioned vertical shorts, with Claude picking the moments.
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp): an MCP server that makes TikTok and Instagram photo slideshows, with Claude writing the slides.
 
 ## Learn
 
